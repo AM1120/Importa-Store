@@ -1,0 +1,62 @@
+:root {
+  --color-charcoal: #292a30;
+  --color-coral: #ff665c;
+  --color-orange: #ff8a3d;
+  --color-warm-white: #f1f1f1;
+  --color-border: rgba(241, 241, 241, 0.35);
+  --font-heading: 'Montserrat', sans-serif;
+  --font-editorial: 'Playfair Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.45;
+  letter-spacing: 0.18px;
+  color: var(--color-warm-white);
+  background: var(--color-charcoal);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  min-height: 100svh;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h2,
+h4 {
+  font-family: var(--font-heading);
+}
+
+h2 {
+  margin: 0 0 8px;
+  color: var(--color-warm-white);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    font-size: 16px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
