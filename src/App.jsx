@@ -75,7 +75,7 @@ function App() {
       </svg>
       <div className="dos-columnas">
         <div className='columna-img'>
-          <img src={img} className="base" width="600" height="400" alt="Contenedor-img"/>
+          <img src={img} className="base" width="600" height="700" alt="Contenedor-img"/>
         </div>
 
         <div className="columna-texto">
