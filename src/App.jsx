@@ -44,7 +44,7 @@ function App() {
     <section id="home">
       <svg className="curve-art home-curves" viewBox="0 20 1450 420" preserveAspectRatio="none" aria-hidden="true" focusable="false">
         <path className="curve-desktop" d="M1010 -30 C1070 95 1125 120 1240 135 S1380 155 1470 210" />
-        <path className="curve-mobile" d="M990 -30 C1050 100 1110 135 1230 145 S1380 175 1470 230" />
+        <path className="curve-mobile" d="M0 155 C100 300 1110 355 1230 365 S1380 390 1470 400" />
       </svg>
       <div className="dos-columnas">
         <div className="columna-texto">
@@ -70,8 +70,8 @@ function App() {
 
     <section id="info">
       <svg className="curve-art info-curves" viewBox="80 0 1450 720" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-        <path className="curve-desktop" d="M-30 35 C120 70 145 315 360 290 C535 270 645 100 825 150 S1045 380 1220 355 C1360 335 1380 205 1470 185" />
-        <path className="curve-mobile" d="M-30 75 C120 95 135 345 350 315 C535 290 615 145 790 185 S1010 395 1190 365 C1350 340 1380 240 1470 265" />
+        <path className="curve-desktop" d="M30 35 C150 70 145 315 300 300 C535 200 645 100 825 170 S1045 390 1420 305 C1420 335 1380 205 1600 195" />
+        <path className="curve-mobile" d="M-30 75 C110 95 135 345 350 315 C535 290 615 145 790 185 S1010 395 1190 365 C1450 340 1380 240 1480 265" />
       </svg>
       <div className="dos-columnas">
         <div className='columna-img'>
@@ -122,7 +122,7 @@ function App() {
 
     <section id='funtion'>
       <svg className="curve-art function-curves" viewBox="180 120 1120 540" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-        <path className="curve-desktop" d="M-30 385 C150 355 260 155 465 180 S710 380 905 340 C1085 305 1135 135 1290 115 S1410 165 1470 205" />
+        <path className="curve-desktop" d="M-30 355 C150 355 260 155 455 150 S700 380 905 340 C1085 300 1035 130 1290 115 S1410 120 1120 50" />
         <path className="curve-mobile" d="M-30 405 C145 365 260 185 470 210 S720 400 920 350 C1090 305 1160 160 1310 145 S1415 190 1470 230" />
       </svg>
       <div className="columna-texto">
